@@ -1,0 +1,46 @@
+country_code = {"india":91,"usa":1,"australia":61,"japan":81,"china":86,"uk":41}
+country = input("Enter country: ")
+print(country_code.get(country, "not found"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
